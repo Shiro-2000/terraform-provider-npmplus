@@ -1,0 +1,25 @@
+# Build output
+terraform-provider-npmplus
+terraform-provider-npmplus.exe
+*.exe
+dist/
+
+# Terraform working files: state and CLI config can hold secrets and local paths
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+*.tfvars
+!examples/**/*.tfvars.example
+*.tfrc
+crash.log
+override.tf
+*_override.tf
+
+# Local API dumps
+live.json
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
